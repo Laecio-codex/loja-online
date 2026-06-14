@@ -1,8 +1,18 @@
-\#Loja Online
+\# Loja Online
 
-Projeto de estudo para  aprender Git.
 
-Sistema de vendas oline
 
-Versão principal d loja oline
+Projeto de estudo para aprender Git.
+
+
+
+Sistema de vendas online
+
+
+
+Versão principal da loja online
+
+
+
+Modulo de documentacao da loja
 
